@@ -43,3 +43,7 @@ DBeaver: localhost, porta 5433, banco retail, usuário analyst, senha local_demo
 
 ## Regras e limitações
 Somente pedidos concluídos entram na receita. Lucro bruto exclui impostos, frete e despesas. RFM usa 01/01/2026 como referência e considera compradores; quintis podem separar empates. Retenção mede atividade mensal, omitindo meses sem atividade. Preços e margens são simplificados. Os testes verificam volumes, datas, itens e reconciliação de receita. Não há resultados executados ou benchmarks validados ainda. Próximo passo: dashboard Power BI com resultados reais da execução.
+
+## Dashboard interativo
+
+[Dashboard web](https://ykaro-ayres.github.io/Inteligencia_comercial_sql/) (requer ativação do GitHub Pages em Settings > Pages > main > /docs). O dashboard usa dados sintéticos gerados em JavaScript, independentes da execução PostgreSQL; os valores não são resultados das consultas SQL. A integração por exportação SQL é uma etapa futura.
