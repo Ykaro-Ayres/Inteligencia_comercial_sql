@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: analyst
+      POSTGRES_PASSWORD: local_demo_only
+      POSTGRES_DB: retail
+    ports:
+      - '127.0.0.1:5433:5432'
+    volumes:
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./sql/02_seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+      - ./sql/03_views_indexes.sql:/docker-entrypoint-initdb.d/03_views_indexes.sql:ro
+      - ./sql/05_quality.sql:/docker-entrypoint-initdb.d/05_quality.sql:ro
